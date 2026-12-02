@@ -1,0 +1,6 @@
+results/
+test-results/
+*.asv
+*.m~
+*.autosave
+

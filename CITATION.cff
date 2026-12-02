@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the repository and Anderson's textbook."
+title: "Quasi-1D De Laval Nozzle Flow with MacCormack's Method"
+type: software
+authors:
+  - family-names: "Swamy"
+    given-names: "Krysal Venissa"
+version: 1.0.0
+date-released: 2026-08-15
+license: MIT
+keywords:
+  - computational fluid dynamics
+  - de Laval nozzle
+  - MacCormack method
+  - quasi-one-dimensional flow
+  - shock capturing
+references:
+  - type: book
+    authors:
+      - family-names: "Anderson"
+        given-names: "John D."
+    title: "Computational Fluid Dynamics: The Basics with Applications"
+    publisher:
+      name: "McGraw-Hill"
+    year: 1995
+    isbn: "9780070016859"
+
